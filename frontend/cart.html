@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | Luxury Time</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem;
+            background: var(--bg-card);
+            margin-bottom: 1rem;
+            border-left: 4px solid var(--primary-color);
+        }
+        .cart-total {
+            text-align: right;
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-top: 2rem;
+            font-family: var(--font-serif);
+        }
+        .empty-cart { text-align: center; color: var(--text-muted); padding: 3rem; font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">LUXURY TIME</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="collection.html">Collection</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+                <li><a href="login.html" id="auth-link">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container" style="max-width: 800px;">
+        <h2 style="font-family: var(--font-serif); color: var(--primary-color); font-size: 2.5rem; margin-bottom: 2rem;">Your Cart</h2>
+        <div id="cart-items"></div>
+        <div class="cart-total" id="cart-total">Total: $0.00</div>
+        <div style="text-align: right; margin-top: 2rem;">
+            <button class="btn" style="padding: 1rem 3rem;" onclick="checkout()">Checkout</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Luxury Time. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
